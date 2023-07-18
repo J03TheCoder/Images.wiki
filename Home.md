@@ -1,1 +1,1 @@
-[cookieBackground](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pxfuel.com%2Fen%2Fquery%3Fq%3Dcookie%2Bclicker&psig=AOvVaw2peqJ9eqkK1no-EEbziHF7&ust=1689797822285000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCODhg8mJmYADFQAAAAAdAAAAABAE)
+![cookieBackground](https://www.pxfuel.com/en/desktop-wallpaper-fvtzx)
