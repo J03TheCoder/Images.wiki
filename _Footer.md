@@ -1,0 +1,1 @@
+[Cookie](https://www.pngitem.com/middle/hJiomRh_cookie-from-cookie-clicker-hd-png-download/)
